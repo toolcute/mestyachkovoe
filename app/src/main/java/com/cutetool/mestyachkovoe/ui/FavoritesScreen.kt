@@ -310,7 +310,7 @@ private fun CidAccountSection(
                     .padding(start = 18.dp, end = 18.dp, top = 118.dp, bottom = 18.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                Row(verticalAlignment = Alignment.Bottom) {
+                Row(verticalAlignment = Alignment.Top) {
                     Surface(
                         shape = RoundedCornerShape(30.dp),
                         color = MaterialTheme.colorScheme.surfaceContainerLowest,
@@ -334,8 +334,8 @@ private fun CidAccountSection(
                         ) {
                             Text(
                                 displayName,
-                                modifier = Modifier.padding(horizontal = 14.dp, vertical = 5.dp),
-                                style = MaterialTheme.typography.headlineMedium,
+                                modifier = Modifier.padding(horizontal = 14.dp, vertical = 4.dp),
+                                style = MaterialTheme.typography.headlineSmall,
                                 fontWeight = FontWeight.ExtraBold,
                                 color = MaterialTheme.colorScheme.onPrimaryContainer,
                                 maxLines = 1,

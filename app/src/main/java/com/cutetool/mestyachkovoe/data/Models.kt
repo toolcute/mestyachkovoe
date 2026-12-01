@@ -344,6 +344,11 @@ object Sources {
         FeedSource("СургутИнформТВ", "https://sitv.ru/rss", Region.KHMAO),
         FeedSource("Ямал-Медиа", "https://yamal-media.ru/rss", Region.YANAO),
         FeedSource("Урал56.Ру", "https://ural56.ru/rss", Region.ORENBURG),
+        FeedSource("Башинформ", "https://www.bashinform.ru/rss", Region.BASHKORTOSTAN),
+        FeedSource("Сургутская трибуна", "https://stribuna.ru/rss", Region.KHMAO),
+        FeedSource("Ямал-Регион", "https://yamal-region.tv/rss", Region.YANAO),
+        FeedSource("Оренбург Медиа", "https://orenburg.media/rss", Region.ORENBURG),
+        FeedSource("Курган и курганцы", "https://kikonline.ru/rss", Region.KURGAN),
 
         // Центральная Россия (без Москвы и Московской области)
         FeedSource("АиФ Тверь", "https://tver.aif.ru/rss/all.php", Region.TVER, FederalDistrict.CENTRAL),
@@ -409,6 +414,8 @@ object Sources {
         FeedSource("МК", "https://www.mk.ru/rss/index.xml", Region.MOSCOW_OBLAST, FederalDistrict.MOSCOW_OBLAST),
         FeedSource("MSK1.RU", "https://msk1.ru/rss-feeds/rss.xml", Region.MOSCOW_OBLAST, FederalDistrict.MOSCOW_OBLAST),
         FeedSource("Мослента", "https://moslenta.ru/feed/", Region.MOSCOW_OBLAST, FederalDistrict.MOSCOW_OBLAST),
+        FeedSource("РТВ Подмосковье", "https://rtv-mo.ru/rss", Region.MOSCOW_OBLAST, FederalDistrict.MOSCOW_OBLAST),
+        FeedSource("Москва.ру", "https://moskva.ru/rss", Region.MOSCOW_OBLAST, FederalDistrict.MOSCOW_OBLAST),
 
         // Приволжье
         FeedSource("АиФ Самара", "https://samara.aif.ru/rss/all.php", Region.SAMARA, FederalDistrict.VOLGA),
@@ -451,6 +458,11 @@ object Sources {
         FeedSource("Грани", "https://www.grani21.ru/rss.xml", Region.CHUVASHIA, FederalDistrict.VOLGA),
         FeedSource("Республика", "https://respublika21.ru/?format=feed&type=rss", Region.CHUVASHIA, FederalDistrict.VOLGA),
         FeedSource("Чебоксары.ру", "https://www.cheboksary.ru/news.rss", Region.CHUVASHIA, FederalDistrict.VOLGA),
+        FeedSource("КП Казань", "https://kazan.kp.ru/rss/all.xml", Region.TATARSTAN, FederalDistrict.VOLGA),
+        FeedSource("Нижегородская правда", "https://nizhgorodskaya-pravda.ru/rss", Region.NIZHNY_NOVGOROD, FederalDistrict.VOLGA),
+        FeedSource("Самарская газета", "https://samgazeta.ru/rss", Region.SAMARA, FederalDistrict.VOLGA),
+        FeedSource("Ульяновская правда", "https://ulpravda.ru/rss", Region.ULYANOVSK, FederalDistrict.VOLGA),
+        FeedSource("Кировская правда", "https://kirovpravda.ru/rss", Region.KIROV, FederalDistrict.VOLGA),
 
         // Сибирь
         FeedSource("АиФ Новосибирск", "https://nsk.aif.ru/rss/all.php", Region.NOVOSIBIRSK, FederalDistrict.SIBERIA),
@@ -492,6 +504,12 @@ object Sources {
         FeedSource("Хакасия", "https://khakasia.info/feed/", Region.KHAKASSIA, FederalDistrict.SIBERIA),
         FeedSource("Шанс", "https://shansonline.ru/index.php?format=feed&type=rss", Region.KHAKASSIA, FederalDistrict.SIBERIA),
         FeedSource("19rus", "https://19rusinfo.ru/?format=feed&type=rss", Region.KHAKASSIA, FederalDistrict.SIBERIA),
+        FeedSource("Сибирский репортер", "https://sibreporter.info/rss", Region.NOVOSIBIRSK, FederalDistrict.SIBERIA),
+        FeedSource("Тайга.инфо", "https://tayga.info/rss", Region.NOVOSIBIRSK, FederalDistrict.SIBERIA),
+        FeedSource("Континент Сибирь", "https://ksonline.ru/rss", Region.NOVOSIBIRSK, FederalDistrict.SIBERIA),
+        FeedSource("Байкал24", "https://baikal24.ru/rss", Region.IRKUTSK, FederalDistrict.SIBERIA),
+        FeedSource("Сибирь.Реалии", "https://www.sibreal.org/rss", Region.ALL, FederalDistrict.SIBERIA),
+        FeedSource("Кузбасс сегодня", "https://kuzbassnews.ru/rss", Region.KEMEROVO, FederalDistrict.SIBERIA),
 
         // Северо-Западный федеральный округ (СЗФО)
         FeedSource("Фонтанка.ру", "https://fontanka.ru/rss-feeds/rss.xml", Region.SAINT_PETERSBURG, FederalDistrict.NORTHWEST),
@@ -545,6 +563,10 @@ object Sources {
         FeedSource("Google Новости: Новгородская область", googleNews("Новгородская область новости"), Region.NOVGOROD, FederalDistrict.NORTHWEST),
         FeedSource("Google Новости: Псковская область", googleNews("Псковская область новости"), Region.PSKOV, FederalDistrict.NORTHWEST),
         FeedSource("Google Новости: Ненецкий АО", googleNews("Ненецкий автономный округ новости"), Region.NENETS, FederalDistrict.NORTHWEST),
+        FeedSource("Петербургский дневник", "https://spbdnevnik.ru/rss", Region.SAINT_PETERSBURG, FederalDistrict.NORTHWEST),
+        FeedSource("Невские новости", "https://nevnov.ru/rss", Region.SAINT_PETERSBURG, FederalDistrict.NORTHWEST),
+        FeedSource("Мурманский вестник", "https://murmanskvestnik.ru/rss", Region.MURMANSK, FederalDistrict.NORTHWEST),
+        FeedSource("Псковская правда", "https://pskovpravda.ru/rss", Region.PSKOV, FederalDistrict.NORTHWEST),
 
         // Юг России (ЮФО)
         FeedSource("161.ru", "https://161.ru/rss/", Region.ROSTOV, FederalDistrict.SOUTH),
@@ -604,6 +626,9 @@ object Sources {
         FeedSource("Google Новости: Симферополь", googleNews("Симферополь новости"), Region.CRIMEA, FederalDistrict.SOUTH),
         FeedSource("Google Новости: Майкоп", googleNews("Майкоп новости"), Region.ADYGEYA, FederalDistrict.SOUTH),
         FeedSource("Google Новости: Элиста", googleNews("Элиста новости"), Region.KALMYKIA, FederalDistrict.SOUTH),
+        FeedSource("Кубань Информ", "https://kubaninform.ru/rss", Region.KRASNODAR, FederalDistrict.SOUTH),
+        FeedSource("Дон24", "https://don24.ru/rss", Region.ROSTOV, FederalDistrict.SOUTH),
+        FeedSource("Крым 24", "https://crimea24.tv/rss", Region.CRIMEA, FederalDistrict.SOUTH),
 
         // Северный Кавказ
         FeedSource("РИА Дагестан", "https://riadagestan.ru/rss/", Region.DAGESTAN, FederalDistrict.NORTH_CAUCASUS),
@@ -648,6 +673,9 @@ object Sources {
         FeedSource("Google Новости: Грозный", googleNews("Грозный новости"), Region.CHECHNYA, FederalDistrict.NORTH_CAUCASUS),
         FeedSource("Google Новости: Владикавказ", googleNews("Владикавказ новости"), Region.NORTH_OSETIA, FederalDistrict.NORTH_CAUCASUS),
         FeedSource("Google Новости: Ставрополь", googleNews("Ставрополь новости"), Region.STAVROPOL, FederalDistrict.NORTH_CAUCASUS),
+        FeedSource("Дагестанская правда", "https://dagpravda.ru/rss", Region.DAGESTAN, FederalDistrict.NORTH_CAUCASUS),
+        FeedSource("Северная Осетия", "https://sevosetia.ru/rss", Region.NORTH_OSETIA, FederalDistrict.NORTH_CAUCASUS),
+        FeedSource("Мир Кавказу", "https://mir-kavkazu.ru/rss", Region.ALL, FederalDistrict.NORTH_CAUCASUS),
 
         // Дальний Восток
         FeedSource("Вести Приморье", "https://vestiprim.ru/rss", Region.PRIMORSKY, FederalDistrict.FAR_EAST),
@@ -698,6 +726,13 @@ object Sources {
         FeedSource("Якутия24", "https://yakutia24.ru/rss", Region.SAKHA, FederalDistrict.FAR_EAST),
         FeedSource("АиФ Якутск", "https://yakutsk.aif.ru/rss/all.php", Region.SAKHA, FederalDistrict.FAR_EAST),
         FeedSource("Google Новости: Якутия", googleNews("Якутия новости"), Region.SAKHA, FederalDistrict.FAR_EAST),
+        FeedSource("Восток-Медиа", "https://vostokmedia.com/rss", Region.PRIMORSKY, FederalDistrict.FAR_EAST),
+        FeedSource("Дальневосточные ведомости", "https://dvvedomosti.ru/rss", Region.KHABAROVSK, FederalDistrict.FAR_EAST),
+        FeedSource("Камчатское время", "https://kamtime.ru/rss", Region.KAMCHATKA, FederalDistrict.FAR_EAST),
+        FeedSource("Сахалинский нефтяник", "https://sakh-neftyanik.ru/rss", Region.SAKHALIN, FederalDistrict.FAR_EAST),
+        FeedSource("Амурская служба новостей", "https://asn24.ru/rss", Region.AMUR, FederalDistrict.FAR_EAST),
+        FeedSource("Якутск вечерний", "https://vecherniy-yakutsk.ru/rss", Region.SAKHA, FederalDistrict.FAR_EAST),
+        FeedSource("Берингов пролив", "https://beringov.ru/rss", Region.CHUKOTKA, FederalDistrict.FAR_EAST),
     )
 
     fun forDistrict(district: FederalDistrict): List<FeedSource> =

@@ -94,7 +94,6 @@ fun VersionDialog(onClose: () -> Unit) {
     var releases by remember { mutableStateOf<List<UpdateManager.ReleaseNote>>(emptyList()) }
     var changelogLoading by remember { mutableStateOf(true) }
     var changelogError by remember { mutableStateOf<String?>(null) }
-    var latestInfo by remember { mutableStateOf<UpdateManager.UpdateInfo?>(null) }
     var downloadId by remember { mutableStateOf<Long?>(null) }
     var downloadInfo by remember { mutableStateOf<UpdateManager.UpdateInfo?>(null) }
     val busy = status is VersionStatus.Checking || status is VersionStatus.Downloading
@@ -128,14 +127,12 @@ fun VersionDialog(onClose: () -> Unit) {
             status = VersionStatus.Checking
             try {
                 val info = UpdateManager.latestRelease()
-                latestInfo = info
                 status = when {
                     info == null -> VersionStatus.Error("В релизах не найден APK-файл.")
                     !UpdateManager.isNewer(info.version, currentVersion) -> VersionStatus.UpToDate
                     else -> VersionStatus.Available(info)
                 }
             } catch (e: Exception) {
-                latestInfo = null
                 status = VersionStatus.Error(e.message ?: "Не удалось проверить обновления")
             }
         }
@@ -284,11 +281,9 @@ fun VersionDialog(onClose: () -> Unit) {
                     }
                 }
 
-                latestInfo?.let { info ->
-                    val displayStatus = status.infoOrNull?.let { status }
-                        ?: VersionStatus.Available(info)
+                status.infoOrNull?.let { info ->
                     UpdateActionCard(
-                        status = displayStatus,
+                        status = status,
                         info = info,
                         isNewer = UpdateManager.isNewer(info.version, currentVersion),
                         onDownload = { startDownload(info) },

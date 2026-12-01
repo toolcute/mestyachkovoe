@@ -26,7 +26,7 @@
 
 ## 📥 Скачайте!!!
 
-Последнюю стабильную версию (`v1.21`) всегда можно скачать в разделе **[Releases](https://github.com/toolcute/mestyachkovoe/releases/latest)**.
+Последнюю стабильную версию (`v1.22`) всегда можно скачать в разделе **[Releases](https://github.com/toolcute/mestyachkovoe/releases/latest)**.
 
 1. Скачайте свеженький apk файлик.
 2. Разрешите установку из неизвестных источников на вашем смартфоне.
